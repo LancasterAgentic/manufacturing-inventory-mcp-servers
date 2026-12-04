@@ -1,19 +1,19 @@
-# Manufacturing, Inventory & Automotive MCP Servers for ChatGPT, Claude & Gemini (7,972 Software Tools)
+# Manufacturing, Inventory & Automotive MCP Servers for ChatGPT, Claude & Gemini (11,239 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **7,972 MRP, MES, warehouse inventory, shop-floor, automotive, and equipment software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **11,239 MRP, MES, warehouse inventory, shop-floor, automotive, and equipment software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,46 +40,60 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 7,972 Manufacturing, Inventory & Automotive MCP Servers (34 Shards)
+## Browse All 11,239 Manufacturing, Inventory & Automotive MCP Servers (48 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 237 | `&Open` to `AidAnnot` | 59.9 KB | [Browse 237 Tools](./stacks/part-001.md) |
-| **Part 002** | 241 | `AIDC Toolkit` to `Ardello` | 60.1 KB | [Browse 241 Tools](./stacks/part-002.md) |
-| **Part 003** | 241 | `ArduMaker` to `Backendless` | 60.0 KB | [Browse 241 Tools](./stacks/part-003.md) |
-| **Part 004** | 240 | `Background Changer` to `Braiins` | 60.2 KB | [Browse 240 Tools](./stacks/part-004.md) |
-| **Part 005** | 239 | `BrainBit` to `CBS Cloud ERP` | 60.3 KB | [Browse 239 Tools](./stacks/part-005.md) |
-| **Part 006** | 237 | `CCC Pinnacle Yard Management` to `Codemed` | 60.2 KB | [Browse 237 Tools](./stacks/part-006.md) |
-| **Part 007** | 234 | `CodePopular` to `Culture Amp` | 60.2 KB | [Browse 234 Tools](./stacks/part-007.md) |
-| **Part 008** | 236 | `Cuntas MíTool` to `Devlandia.net` | 60.1 KB | [Browse 236 Tools](./stacks/part-008.md) |
-| **Part 009** | 236 | `DEVXI` to `Edia · AI Platform to Improve K` | 60.1 KB | [Browse 236 Tools](./stacks/part-009.md) |
-| **Part 010** | 239 | `Edibar-RMS` to `Extendago Connect` | 60.1 KB | [Browse 239 Tools](./stacks/part-010.md) |
-| **Part 011** | 239 | `Extensiv Order Manager` to `FotaHub` | 60.2 KB | [Browse 239 Tools](./stacks/part-011.md) |
-| **Part 012** | 241 | `Fotoware` to `GP Software` | 60.1 KB | [Browse 241 Tools](./stacks/part-012.md) |
-| **Part 013** | 238 | `GPS Freight One` to `HyperFast` | 60.1 KB | [Browse 238 Tools](./stacks/part-013.md) |
-| **Part 014** | 237 | `HyperFrames` to `Inventory Planner` | 60.2 KB | [Browse 237 Tools](./stacks/part-014.md) |
-| **Part 015** | 240 | `Inventory Presser` to `Kiamo` | 60.0 KB | [Browse 240 Tools](./stacks/part-015.md) |
-| **Part 016** | 240 | `KIBO Commerce` to `LINE Messaging` | 60.0 KB | [Browse 240 Tools](./stacks/part-016.md) |
-| **Part 017** | 238 | `Lineplate` to `MarketScale` | 60.2 KB | [Browse 238 Tools](./stacks/part-017.md) |
-| **Part 018** | 238 | `Markforged` to `missed messages` | 60.2 KB | [Browse 238 Tools](./stacks/part-018.md) |
-| **Part 019** | 240 | `Mission GPS Transport System` to `NetStacks` | 60.1 KB | [Browse 240 Tools](./stacks/part-019.md) |
-| **Part 020** | 240 | `NetSuite Procurement` to `OneCrib Enterprise` | 60.1 KB | [Browse 240 Tools](./stacks/part-020.md) |
-| **Part 021** | 241 | `OneLocal LocalContacts` to `Patchwork 3D` | 60.3 KB | [Browse 241 Tools](./stacks/part-021.md) |
-| **Part 022** | 240 | `Patent Cockpit` to `PowerTask B2B` | 60.2 KB | [Browse 240 Tools](./stacks/part-022.md) |
-| **Part 023** | 236 | `POWERTRACE HSM Software Stack` to `Quantistry` | 60.0 KB | [Browse 236 Tools](./stacks/part-023.md) |
-| **Part 024** | 242 | `Quantra` to `Riggr` | 60.2 KB | [Browse 242 Tools](./stacks/part-024.md) |
-| **Part 025** | 241 | `Rikdom` to `SelectsysTech` | 60.1 KB | [Browse 241 Tools](./stacks/part-025.md) |
-| **Part 026** | 240 | `Seleya` to `Sinersoft` | 60.2 KB | [Browse 240 Tools](./stacks/part-026.md) |
-| **Part 027** | 235 | `SINFOSY` to `Spatial` | 60.1 KB | [Browse 235 Tools](./stacks/part-027.md) |
-| **Part 028** | 238 | `Spatial Wave` to `Synthetis` | 60.1 KB | [Browse 238 Tools](./stacks/part-028.md) |
-| **Part 029** | 239 | `Synthetix Chat` to `Themescape` | 60.1 KB | [Browse 239 Tools](./stacks/part-029.md) |
-| **Part 030** | 238 | `Thermeon CARS+` to `Trinnex` | 60.1 KB | [Browse 238 Tools](./stacks/part-030.md) |
-| **Part 031** | 240 | `Triple M` to `Vestmark` | 60.2 KB | [Browse 240 Tools](./stacks/part-031.md) |
-| **Part 032** | 240 | `Vet by SafeDep` to `WeCr8 Solutions` | 60.2 KB | [Browse 240 Tools](./stacks/part-032.md) |
-| **Part 033** | 241 | `Wedof` to `Zaphiro` | 60.1 KB | [Browse 241 Tools](./stacks/part-033.md) |
-| **Part 034** | 90 | `Zapme` to `Đúng Chưa?` | 23.1 KB | [Browse 90 Tools](./stacks/part-034.md) |
+| **Part 001** | 237 | `#sudo R1` to `Affiliate.com` | 60.1 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 235 | `Affinity Code` to `American POS` | 60.3 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 240 | `American Unit` to `ARViewz` | 60.3 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 239 | `ARYA` to `Aware ERP: MRP` | 60.2 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 238 | `Awesome Data` to `BizDirect Asia` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 235 | `Bizezz` to `Bumpa` | 60.2 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 235 | `Bumpups` to `CCleaner Makes Your Computer Faster & More Secure` | 60.2 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 235 | `CDA Software` to `Clidd` | 60.3 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 235 | `Client.co` to `Confluent Kafka Single Node Image` | 60.3 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 231 | `ConforgeLabs Manufacturing Intelligence Platform` to `CutMaster 2D` | 60.2 KB | [Browse 231 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 236 | `Cutout Service` to `Deepsona` | 60.2 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 232 | `Deeto` to `Domyn` | 60.2 KB | [Browse 232 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 238 | `Don't forget to REFLECT IT` to `Eigen OneView` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 238 | `Eightwire` to `Evialog` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 237 | `EvidSeek` to `FISMATT Sistema Académico Institucional (SAI)` | 60.2 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 238 | `FIT Global` to `Ft Tech` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 241 | `FTH Automation` to `Goals` | 60.2 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 236 | `Gocious Product Portfolio Platform` to `HeppChat` | 60.4 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 239 | `Hepta Insights` to `IdriveAI` | 60.4 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-019.md) |
+| **Part 020** | 235 | `IDS` to `Intellinum` | 60.3 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-020.md) |
+| **Part 021** | 236 | `Intellis` to `JISA Softech` | 60.3 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 022** | 240 | `Jitsu` to `Koi Labs` | 60.2 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-022.md) |
+| **Part 023** | 238 | `Koibox` to `LexForge` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-023.md) |
+| **Part 024** | 236 | `Lexi Solution` to `M&M Devs` | 60.1 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-024.md) |
+| **Part 025** | 234 | `M&M Record Management System` to `MecNexo` | 60.2 KB | [Browse 234 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-025.md) |
+| **Part 026** | 237 | `Medalyst` to `Mitimes` | 60.3 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-026.md) |
+| **Part 027** | 238 | `Mitra Torre de Controle` to `MyPlantFloor` | 60.4 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-027.md) |
+| **Part 028** | 238 | `MyPlayer` to `Nora Ai` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-028.md) |
+| **Part 029** | 239 | `Nordchecks` to `ONMILLI` | 60.3 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-029.md) |
+| **Part 030** | 238 | `OnMobile` to `ParBuddy` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-030.md) |
+| **Part 031** | 238 | `Parcel Wing` to `Planivia` | 60.4 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-031.md) |
+| **Part 032** | 233 | `Planned` to `ProDataAI Lens` | 60.2 KB | [Browse 233 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-032.md) |
+| **Part 033** | 238 | `Prodeceo` to `QuGEM` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-033.md) |
+| **Part 034** | 238 | `Quick Event` to `Resilinc Agentic AI for Supply Chain Risk & Compliance` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-034.md) |
+| **Part 035** | 238 | `Resolutiion` to `Sai Pedido` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-035.md) |
+| **Part 036** | 237 | `SAJ Dyno` to `Sensorfact` | 60.1 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-036.md) |
+| **Part 037** | 237 | `Sensoria Health` to `SimpliFleet` | 60.2 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-037.md) |
+| **Part 038** | 232 | `Simplify Hospitality` to `Social Value Engine` | 60.2 KB | [Browse 232 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-038.md) |
+| **Part 039** | 234 | `Social Value Portal` to `Standridge Software` | 60.3 KB | [Browse 234 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-039.md) |
+| **Part 040** | 236 | `Stanford Telematics` to `Sysmo` | 60.2 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-040.md) |
+| **Part 041** | 239 | `SYSPAN` to `TERES` | 60.3 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-041.md) |
+| **Part 042** | 235 | `Terminal Industries` to `topdominio` | 60.2 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-042.md) |
+| **Part 043** | 235 | `TopHat Security` to `TwinVision` | 60.2 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-043.md) |
+| **Part 044** | 237 | `twl` to `Verimor SMS API` | 60.3 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-044.md) |
+| **Part 045** | 238 | `Veris Health` to `VSN` | 60.1 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-045.md) |
+| **Part 046** | 236 | `VTA Software & Service` to `WireframeSketcher` | 60.3 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-046.md) |
+| **Part 047** | 238 | `Wiremind Cargo` to `ZapWhat` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-047.md) |
+| **Part 048** | 116 | `Zark` to `Đúng Chưa?` | 29.7 KB | [Browse 116 Tools](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/stacks/part-048.md) |
 
 ---
 
