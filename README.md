@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Manufacturing, Inventory & Automotive by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/manufacturing-inventory/](https://lancasteragentic.github.io/manufacturing-inventory/) and live at [https://universalmcp.app/category/manufacturing-and-supply-chain](https://universalmcp.app/category/manufacturing-and-supply-chain):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Manufacturing MRP, BOMs & Production Planning](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/manufacturing-mrp-mcp-servers.md)** | 845 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/manufacturing-mrp/) |
+| **[Shop Floor Control, MES & Machine Monitoring](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/shop-floor-mes-mcp-servers.md)** | 534 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/shop-floor-mes/) |
+| **[Multi-Location Inventory & Reorder Planning](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/inventory-warehouse-control-mcp-servers.md)** | 961 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/inventory-warehouse-control/) |
+| **[Wholesale Distribution & B2B Supply](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/wholesale-distribution-mcp-servers.md)** | 589 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/wholesale-distribution/) |
+| **[Automotive Dealerships (DMS), Parts & Aftermarket](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/automotive-dealership-dms-mcp-servers.md)** | 643 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/automotive-dealership-dms/) |
+| **[Quality Management (QMS), ISO 9001 & CAPA](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/quality-management-qms-mcp-servers.md)** | 144 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/quality-management-qms/) |
+| **[PLM, Engineering Change Orders (ECO) & CAD](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/plm-cad-engineering-mcp-servers.md)** | 398 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/plm-cad-engineering/) |
+| **[Food & Beverage Manufacturing & Lot Traceability](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/food-beverage-manufacturing-mcp-servers.md)** | 158 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/food-beverage-manufacturing/) |
+| **[Equipment Rental, Heavy Machinery & Tool Cribs](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/equipment-rental-heavy-machinery-mcp-servers.md)** | 192 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/equipment-rental-heavy-machinery/) |
+| **[Procurement, RFQs & Supplier Portals](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers/blob/main/industries/procurement-supplier-portals-mcp-servers.md)** | 377 | [Docs Page](https://lancasteragentic.github.io/manufacturing-inventory/procurement-supplier-portals/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Manufacturing, Inventory & Automotive Software Integrations
 
 | Software | Category | Description | Connect |
