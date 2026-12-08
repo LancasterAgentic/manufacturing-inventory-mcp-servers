@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "fishbowl": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/fishbowl"
+    },
+    "inflow": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/inflow"
+    },
+    "unleashed": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/unleashed"
+    }
+  }
+}
